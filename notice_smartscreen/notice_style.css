@@ -1,0 +1,16 @@
+body {
+    margin: 0 auto;
+    padding: 16px;
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    border: 1px solid #ccc;
+}
+
+footer {
+    margin-top: 32px;
+    text-align: center;
+}
